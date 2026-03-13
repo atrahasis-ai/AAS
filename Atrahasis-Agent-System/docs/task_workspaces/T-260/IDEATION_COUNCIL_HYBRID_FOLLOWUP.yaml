@@ -1,0 +1,156 @@
+IDEATION_COUNCIL_HYBRID_FOLLOWUP:
+  domain: "hybrid native server framework concepts combining semantic-spine discipline with lease-aware advanced execution surfaces"
+  generated_at: "2026-03-13T08:12:00Z"
+  agent: "Marduk"
+  basis_concepts: ["IC-2", "IC-3"]
+  trigger: |
+    User requested a focused council pass to determine whether IC-2 and IC-3
+    can be merged into a more powerful and future-rich framework concept, or
+    whether it is better to proceed with IC-3 directly.
+  consensus_level: "MAJORITY"
+
+  synthesis_principles:
+    - "Keep IC-2's transport-neutral semantic spine as the stable default framework core."
+    - "Admit IC-3's strongest ideas only as explicit advanced profiles, not as the default path for every tool server."
+    - "Make continuation and execution-priming visible, first-class, and opt-in."
+    - "Preserve automatic accountable result wrapping in every mode."
+    - "Keep runtime handoff explicit so C23 remains execution authority."
+
+  council_verdict:
+    answer: "YES"
+    summary: |
+      A stronger hybrid is possible. The best version is not raw IC-3, but an
+      IC-2 core that absorbs IC-3's lease-aware and future-rich behaviors as
+      explicit advanced framework profiles. Going straight to IC-3 would still
+      maximize ambition, but it makes every server pay the complexity cost of
+      runtime-heavy behavior whether it needs it or not.
+
+  round_1:
+    visionary:
+      concept_name: "Profile-Gated Lease-Aware Semantic Framework"
+      position: |
+        The merge works if the framework is born with explicit advanced surfaces
+        for continuation and execution-priming, rather than trying to bolt them
+        on later. That gives most of IC-3's future power without forcing the
+        whole framework to behave like a workflow engine.
+      novelty_estimate: 5
+      feasibility_estimate: 4
+
+    systems_thinker:
+      concept_name: "Semantic Spine with Advanced Execution Profiles"
+      position: |
+        The safest hybrid keeps one canonical semantic pipeline and adds
+        profile-gated handler classes: core, continuation-capable, and
+        priming-capable. That preserves IC-2's discipline while directly
+        honoring C42's conformance levels and keeping C23 outside the framework
+        authority boundary.
+      novelty_estimate: 4
+      feasibility_estimate: 4
+
+    critic:
+      concept_name: "Do Not Let the Hybrid Collapse into IC-3"
+      position: |
+        A hybrid only wins if the simple path remains genuinely simple. If every
+        developer must understand priming contracts, continuation lifecycles,
+        and runtime preparation just to expose a basic tool, then the merge is
+        not a hybrid at all; it is IC-3 with better marketing.
+      novelty_estimate: 4
+      feasibility_estimate: 5
+
+  round_2:
+    systems_thinker_challenges_visionary: |
+      Future-rich is not enough. The hybrid has to state where framework
+      exposure ends and runtime authority begins, or it will drift into C23.
+
+    critic_challenges_both: |
+      If the hybrid cannot still meet the 50-line target for ordinary tools, the
+      design loses its ecosystem viability and should not beat IC-2.
+
+    visionary_response: |
+      Agreed. The winning hybrid should preserve a strict fast path while making
+      advanced profiles explicit, discoverable, and architecturally central.
+
+  concepts:
+    - concept_id: "IC-4"
+      title: "Profile-Gated Semantic Spine"
+      summary: |
+        Preserve IC-2's semantic-spine architecture as the mandatory framework
+        core, then add explicit advanced profiles for continuation-capable and
+        execution-priming-capable tools. The default developer path remains
+        minimal, but the framework is born with first-class hooks for C42's
+        richer behavior instead of treating them as future afterthoughts.
+      novelty_score: 5
+      feasibility_score: 4
+      key_innovation: "A single canonical server core with opt-in advanced execution profiles that retain strict semantic discipline"
+      technical_approach: |
+        Keep one internal pipeline for register -> validate -> authorize ->
+        invoke -> wrap -> publish. Expose three capability profiles:
+        `CORE`, `CONTINUATION`, and `PRIMED`. The public framework API defaults
+        to `CORE`, while advanced handlers opt into the richer lifecycle and
+        explicit runtime-handoff surfaces. Adapters for FastAPI, Express, and
+        Actix remain thin shells over the same semantic kernel.
+      performance_profile: |
+        Near-IC-2 ergonomics and implementation cost for ordinary tools, with
+        targeted complexity only for handlers that opt into advanced profiles.
+      benefits:
+        - "More powerful and future-rich than IC-2 because advanced C42 behavior is designed in from the start"
+        - "More disciplined than IC-3 because not every server pays the advanced complexity tax"
+        - "Best fit for T-261, T-262, and T-281 because profiles are explicit and certifiable"
+        - "Strongest chance of preserving the 50-line target for simple tools"
+      known_risks:
+        - "Profile boundaries must be sharply defined or the framework will fragment"
+        - "Advanced-profile ergonomics may still feel heavy if runtime handoff objects are overexposed"
+      recommendation_vs_ic3: |
+        Better than raw IC-3 for the likely mission of T-260 because it retains
+        most of IC-3's future power without making the whole framework runtime-heavy.
+      hitl_required: true
+
+    - concept_id: "IC-5"
+      title: "Lease-Progressive Adapter Fabric"
+      summary: |
+        A more aggressive hybrid where the semantic spine is still present, but
+        lease-awareness and execution-readiness become deeper framework-native
+        objects across the adapter layer. This is closer to IC-3, but with
+        somewhat better structural discipline than the original raw concept.
+      novelty_score: 5
+      feasibility_score: 3
+      key_innovation: "A framework that treats advanced tool exposure as progressive readiness toward runtime-governed execution"
+      technical_approach: |
+        Define handlers as progressively richer classes: immediate, continuation,
+        primed. The framework internally carries readiness state, priming
+        artifacts, and runtime-handoff contracts as first-class objects instead
+        of treating them as optional metadata. Adapters expose these as advanced
+        framework surfaces rather than thin add-ons.
+      performance_profile: |
+        Richer than IC-4 for advanced servers, but significantly heavier for
+        framework authors and more likely to leak complexity into normal tool
+        development.
+      benefits:
+        - "Closest path to IC-3's long-term power while still keeping a semantic spine"
+        - "Best if the goal is to make T-260 a major architectural surface rather than just a developer framework"
+      known_risks:
+        - "Still drifts close to runtime territory"
+        - "Higher implementation burden across Python, TypeScript, and Rust"
+        - "Much easier for the simple path to become contaminated by advanced lifecycle complexity"
+      recommendation_vs_ic3: |
+        Better structured than raw IC-3, but still close enough to IC-3 that the
+        practical gain is narrower than with IC-4.
+      hitl_required: true
+
+  recommended_concepts: ["IC-4"]
+
+  decision_shortcut:
+    - "Choose IC-4 if you want the best hybrid: stronger and more future-rich than IC-2, but safer and more buildable than IC-3."
+    - "Choose IC-5 if you want a near-IC-3 architecture with slightly better structural discipline."
+    - "Choose IC-3 only if you explicitly want maximum ambition even at the cost of heavier framework complexity and greater spill into C23 territory."
+
+  dissent_record:
+    - point: "The simple tool path must remain genuinely simple or the hybrid has failed"
+      minority: "Critic"
+      monitoring_flag: "FEASIBILITY must define the hard developer-experience ceiling for the core profile"
+    - point: "Future-rich framework behavior is valuable only if C23 authority remains explicit and external"
+      minority: "Systems Thinker"
+      monitoring_flag: "DESIGN must define a strict boundary between framework priming and runtime lease issuance"
+    - point: "Advanced profiles should be born as first-class surfaces, not a later retrofit"
+      minority: "Visionary"
+      monitoring_flag: "Selected concept must treat continuation and priming as native framework profiles rather than ad hoc extensions"

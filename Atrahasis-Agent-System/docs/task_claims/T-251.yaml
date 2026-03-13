@@ -1,0 +1,14 @@
+task_id: "T-251"
+agent_name: "Ninsubur"
+invention_ids: []
+target_specs: []
+title: "A2A-to-AACP Universal Bridge"
+platform: "CODEX"
+claimed_at: "2026-03-13T02:59:01.7427383-05:00"
+updated_at: "2026-03-13T02:59:01.7427383-05:00"
+status: "IN_PROGRESS"
+scope:
+  safe_zone_paths:
+    - "docs/task_workspaces/T-251/"
+  pipeline_type: "AAS"
+notes: "Claimed by Ninsubur after verifying T-214 is complete and confirming no active overlapping claim. FULL PIPELINE ideation gate applies: invention_ids remain empty until explicit user approval is recorded in docs/task_workspaces/T-251/HITL_APPROVAL.md."

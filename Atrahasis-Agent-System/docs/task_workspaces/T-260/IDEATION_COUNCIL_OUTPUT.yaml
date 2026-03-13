@@ -1,0 +1,170 @@
+IDEATION_COUNCIL_OUTPUT:
+  domain: "native server framework / semantic tool serving / developer ergonomics under sovereign protocol constraints"
+  generated_at: "2026-03-13T08:00:00Z"
+  agent: "Marduk"
+  consensus_level: "MAJORITY"
+
+  round_1:
+    visionary:
+      concept_name: "Lease-Aware Server Cell Fabric"
+      position: |
+        Treat the server framework as more than a decorator library. It should be
+        the managed exposure surface for high-trust tool servers, with explicit
+        continuation profiles, execution-priming hooks, handler staging, and
+        visible runtime-handoff boundaries. This creates a powerful native
+        framework that makes `C42` and `C23` feel like one coherent developer
+        surface.
+      novelty_estimate: 5
+      feasibility_estimate: 2
+
+    systems_thinker:
+      concept_name: "Semantic Spine Adapter Fabric"
+      position: |
+        Keep one transport-neutral semantic server core and put thin framework
+        adapters around it. The core owns `TL{}` registration, schema binding,
+        invocation normalization, accountable result wrapping, and optional
+        continuation / priming profiles. `FastAPI`, `Express`, and `Actix`
+        adapters simply expose that core idiomatically. This best respects `C42`
+        without turning `T-260` into a runtime or SDK omnibus.
+      novelty_estimate: 4
+      feasibility_estimate: 4
+
+    critic:
+      concept_name: "Decorator-Native Convenience Framework"
+      position: |
+        Optimize brutally for the 50-line target. Developers should be able to
+        expose a tool with one decorator, one schema declaration, and almost no
+        awareness of the deeper protocol machinery. This is the easiest path to
+        adoption, but it risks burying too much policy and lifecycle behavior in
+        framework magic or duplicating semantics across language-specific stacks.
+      novelty_estimate: 3
+      feasibility_estimate: 5
+
+  round_2:
+    systems_thinker_challenges_visionary: |
+      A framework that couples too tightly to `C23` runtime behavior will overrun
+      the task boundary. `T-260` must expose runtime handoff hooks, not become a
+      second execution substrate.
+
+    critic_challenges_both: |
+      If the framework is only elegant for framework authors and not for tool
+      developers, the Alternative B ecosystem will stall. The 50-line target is
+      not a nice-to-have; it is the adoption constraint.
+
+    visionary_response: |
+      The useful insight is not "make the framework heavy." It is that advanced
+      `C42` behaviors should be first-class and opt-in, not bolted on later in a
+      way that fractures the developer model.
+
+  concepts:
+    - concept_id: "IC-1"
+      title: "Decorator-Native Convenience Framework"
+      summary: |
+        A framework-first design that prioritizes the plain-function developer
+        experience above almost everything else. Each language stack offers a
+        highly idiomatic decorator or annotation API that auto-registers tools,
+        infers schemas where possible, validates inputs, wraps results, and
+        exposes default HTTP/gRPC bindings with minimal visible ceremony.
+      novelty_score: 3
+      feasibility_score: 5
+      key_innovation: "Extreme low-boilerplate exposure of AACP-native tools through language-idiomatic decorators"
+      technical_approach: |
+        Make decorators and registration helpers the primary abstraction; keep a
+        light internal framework kernel; let host-framework integrations own much
+        of the developer experience; and push advanced `C42` features behind
+        optional extension decorators.
+      potential_applications:
+        - "Fastest adoption path for simple native AACP tool servers"
+        - "Strongest fit for the 50-line target"
+        - "Good bootstrap story for early Alternative B ecosystem growth"
+      known_risks:
+        - "Policy and lifecycle behavior may become too implicit"
+        - "Cross-language consistency may degrade as Python, TypeScript, and Rust drift"
+        - "Advanced continuation / priming support may feel bolted on instead of designed in"
+      prior_art_concerns:
+        - "Looks similar to modern web and plugin SDK ergonomics unless the semantic accountability pipeline is made central"
+      research_questions:
+        - "How much schema inference is safe before semantic contracts become ambiguous?"
+        - "What minimum explicitness is required so developers can still reason about grants, wrapping, and priming behavior?"
+      hitl_required: true
+
+    - concept_id: "IC-2"
+      title: "Semantic Spine Adapter Fabric"
+      summary: |
+        A two-layer framework architecture with one transport-neutral semantic
+        spine and thin host-framework adapters. The spine owns tool registration,
+        manifest/tool-catalog publication, schema binding, invocation
+        normalization, accountable result wrapping, and profile-gated `C42`
+        features (`CORE`, `CONTINUATION`, `PRIMED`). Framework adapters for
+        `FastAPI`, `Express`, and `Actix` expose those capabilities idiomatically
+        without redefining semantics.
+      novelty_score: 4
+      feasibility_score: 4
+      key_innovation: "One canonical semantic server core with adapter shells that preserve both strict protocol semantics and low-boilerplate developer ergonomics"
+      technical_approach: |
+        Define a stable internal tool-server pipeline: register -> validate ->
+        authorize -> invoke -> wrap -> publish. Make immediate invocation the
+        default path, then add explicit opt-in continuation and execution-priming
+        hooks aligned to `C42` conformance profiles. Keep runtime-handoff
+        contracts explicit so `C23` remains execution authority.
+      potential_applications:
+        - "Canonical native framework for Python, TypeScript, and Rust"
+        - "Clean substrate for `T-261` registry, `T-262` SDK, and `T-281` conformance"
+        - "Strong fit for native-versus-bridge parity with `T-250` and `T-251`"
+        - "Supports both simple tools and advanced `C42`-aware servers without splitting the framework"
+      known_risks:
+        - "The adapter/core split can become abstract if the public API is not carefully simplified"
+        - "Manifest publication and tool registration boundaries must stay cleanly separated from registry responsibilities"
+        - "Execution-priming hooks may still tempt scope spill into `C23` if not explicitly bounded"
+      prior_art_concerns:
+        - "Middleware-pipeline and adapter architectures are known; novelty depends on the Atrahasis-specific fusion of semantic accountability, `C42` profiles, and runtime-handoff discipline"
+      research_questions:
+        - "What is the smallest stable server-core contract that still supports all three `C42` profiles?"
+        - "How should adapters expose advanced continuation / priming features without degrading the 50-line simple path?"
+        - "Which framework responsibilities belong in `T-260` versus later `T-262` SDK abstractions?"
+      hitl_required: true
+
+    - concept_id: "IC-3"
+      title: "Lease-Aware Server Cell Fabric"
+      summary: |
+        A powerful framework where the server surface is deeply coupled to
+        continuation and execution-readiness, treating advanced tool handlers as
+        managed cells with built-in priming and runtime-handoff preparation.
+        This makes `C42` and `C23` feel tightly integrated and gives the richest
+        long-term architecture, but it pushes the framework close to runtime
+        territory.
+      novelty_score: 5
+      feasibility_score: 2
+      key_innovation: "A server framework that treats advanced tool handlers as lease-aware execution surfaces rather than plain request handlers"
+      technical_approach: |
+        Extend the server core to model immediate handlers, continuation-capable
+        handlers, and execution-primed handlers as distinct framework-managed
+        exposure classes; surface runtime-handoff contracts and priming state as
+        first-class framework objects; and make policy-visible readiness part of
+        tool registration itself.
+      potential_applications:
+        - "High-consequence native tool ecosystems with strong runtime integration"
+        - "Most future-powerful base for advanced `C42` and `C23` collaboration"
+      known_risks:
+        - "Strong scope spill into runtime and operations concerns"
+        - "Heavier implementation burden across all three language targets"
+        - "Could make simple tools pay complexity cost for rare advanced cases"
+      prior_art_concerns:
+        - "May resemble workflow/runtime-host architectures more than a server framework if not tightly bounded"
+      research_questions:
+        - "How much runtime awareness can the framework own without displacing `C23`?"
+        - "Can a lease-aware design still meet the 50-line target for simple tools?"
+      hitl_required: true
+
+  recommended_concepts: ["IC-2"]
+
+  dissent_record:
+    - point: "Advanced `C42` behaviors must be designed in, not retrofitted after the simple path hardens"
+      minority: "Visionary"
+      monitoring_flag: "Selected concept must expose explicit continuation and priming profiles even if they remain opt-in"
+    - point: "Framework ergonomics are part of the invention, not a packaging detail"
+      minority: "Critic"
+      monitoring_flag: "FEASIBILITY must define a hard developer-experience target and show how the public API stays below the complexity ceiling"
+    - point: "The framework must not overtake runtime authority"
+      minority: "Systems Thinker"
+      monitoring_flag: "DESIGN must keep `C23` lease issuance and execution control outside the framework core"

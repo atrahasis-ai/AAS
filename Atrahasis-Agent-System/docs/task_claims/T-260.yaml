@@ -1,0 +1,14 @@
+task_id: "T-260"
+agent_name: "Marduk"
+invention_ids: []
+target_specs: []
+title: "AACP Native Server Framework"
+platform: "CODEX"
+claimed_at: "2026-03-13T07:59:47Z"
+updated_at: "2026-03-13T07:59:47Z"
+status: "IN_PROGRESS"
+scope:
+  safe_zone_paths:
+    - "docs/task_workspaces/T-260/"
+  pipeline_type: "AAS"
+notes: "Claimed by Marduk after verifying T-240, T-220, and T-221 are complete and confirming no live write-surface overlap with active T-244, T-250, or T-251. FULL PIPELINE ideation gate applies: invention_ids remain empty until explicit user approval is recorded in docs/task_workspaces/T-260/HITL_APPROVAL.md."

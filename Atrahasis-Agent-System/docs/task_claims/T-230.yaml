@@ -1,0 +1,21 @@
+task_id: "T-230"
+agent_name: "Marduk"
+invention_ids:
+  - "C40"
+target_specs: []
+title: "AACP-Auth Security Module"
+platform: "CODEX"
+claimed_at: "2026-03-12T13:12:05Z"
+updated_at: "2026-03-12T13:54:59.3126201Z"
+status: "DONE"
+scope:
+  safe_zone_paths:
+    - "docs/task_workspaces/T-230/"
+    - "docs/prior_art/C40/"
+    - "docs/specifications/C40/"
+    - "docs/invention_logs/C40_IDEATION.md"
+    - "docs/invention_logs/C40_REFINED_INVENTION_CONCEPT.yaml"
+    - "docs/invention_logs/C40_FEASIBILITY.md"
+    - "docs/invention_logs/C40_ASSESSMENT.md"
+  pipeline_type: "AAS"
+notes: "DONE. User approved IC-2 for promotion on 2026-03-12 ('proceed with IC-2'). T-230 completed the full pipeline as C40 Dual-Anchor Authority Fabric (DAAF): dual-anchor trust model, four bounded security profiles, canonical authority binding (`ABP-v1` / `SIG-v1`), replay and downgrade defenses, and explicit capability-grant rules. Shared-state updates were applied and the archived handoff is at docs/handoffs/applied/T-230_CODEX_HANDOFF.md."
